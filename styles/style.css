@@ -1,4 +1,8 @@
-
+body {
+  width: 1100px;
+  margin: 0 auto;
+  font-family: Raleway;
+}
 /* Шапка сайта */
 .header {
   display: grid;
