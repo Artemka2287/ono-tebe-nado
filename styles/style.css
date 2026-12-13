@@ -6,9 +6,9 @@ body {
 /* Шапка сайта */
 .header {
   display: grid;
-  grid-template-columns: 1fr min-content 1fr;
+  grid-template-columns: 1fr 148px 1fr;
   align-items: center;
-  padding: 92px 24px;
+  padding: 92px 50px;
 }
 
 /* Меню навигации */
@@ -28,7 +28,7 @@ body {
 }
 
 .header__link {
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 .header__link_active {
@@ -84,6 +84,13 @@ body {
   z-index: 0;
   inset: 0;
   background-color: rgba(0, 0, 0, 0.6);
+}
+.cover__title {
+  font-size: 100px;
+  font-weight: bold;
+  line-height: 1.15;
+  letter-spacing: 30px;
+  text-transform: uppercase;
 }
 
 /* Главный заголовок */
@@ -168,7 +175,7 @@ body {
 
 .lots__card-list-item {
   width: calc((100% - 50px) / 3);
-  min-height: 563px;
+  min-height: 596px;
 }
 
 /* Ссылка и сама карточка */
@@ -185,8 +192,8 @@ body {
   flex-direction: column;
   justify-content: space-between;
   height: 100%;
-  min-height: 563px;
-  padding: 48px 40px;
+  padding: 50px 40px;
+  min-height: 596px;
   color: #fff;
   background-position: center;
   background-size: cover;
@@ -237,7 +244,7 @@ body {
 /* Секция «Об аукционе» */
 .about {
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: 334px 1fr;
   gap: 25px;
   padding: 180px 24px 0;
 }
